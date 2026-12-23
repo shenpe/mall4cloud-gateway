@@ -1,0 +1,17 @@
+{
+  "name": "mall4cloud-gateway",
+  "system": "mall4cloud",
+  "role": "ENTRY",
+  "description": "Spring Cloud Gateway 统一网关，系统唯一入口。按 Nacos 路由把 /mall4cloud_xxx/** 转发到对应微服务，处理跨域、统一鉴权与接口文档聚合。",
+  "techStack": "Java 17 / Spring Boot 4.0.3 / Spring Cloud Gateway / Nacos",
+  "isEntry": true,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [],
+  "modules": [
+    "mall4cloud-gateway"
+  ],
+  "language": "Java",
+  "port": 8000
+}
